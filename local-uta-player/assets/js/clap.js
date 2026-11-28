@@ -13,7 +13,7 @@
  *                                  429 のときは回数の制限
  */
 (function () {
-  var CLAP_ENDPOINT = "";
+  var CLAP_ENDPOINT = "https://lup-clap.lup-clap.workers.dev";
   var MAX = 140;
 
   function ready(fn) {
