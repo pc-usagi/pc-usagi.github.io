@@ -132,13 +132,13 @@
           <li>配布サイトの「Microsoft Store で入手」から、ストアのページを開いてご購入ください（500円・買い切り）。</li>
           <li>ストアの画面で「インストール」を押します。</li>
           <li>スタートメニューから Local Uta Player を起動します。</li>
-          <li>最初の画面で「サンプルで試す」か「フォルダを選択…」を選びます（<a href="#samples">3. サンプル曲で試す</a>／<a href="#folders">4. 音楽フォルダを追加する</a>）。</li>
+          <li>最初の画面で「サンプルで試す」を選び、動作を確認してください（<a href="#samples">3. サンプル曲で試す</a>）。問題がなければ、「フォルダを選択…」でお手持ちの音楽フォルダを追加してください（<a href="#folders">4. 音楽フォルダを追加する</a>）。</li>
         </ol>
         <ol data-l="en">
           <li>Use “Get it from Microsoft Store” on the website to open the Store page and buy the app (¥500, one-time purchase).</li>
           <li>Press “Install” in the Store.</li>
           <li>Open Local Uta Player from the Start menu.</li>
-          <li>On the first screen, choose “Try with Samples” or “Choose Folder…” (<a href="#samples">3. Try the Samples</a> / <a href="#folders">4. Add a Music Folder</a>).</li>
+          <li>On the first screen, choose “Try with Samples” and check that the app works (<a href="#samples">3. Try the Samples</a>). If everything is fine, add your own music folder with “Choose Folder…” (<a href="#folders">4. Add a Music Folder</a>).</li>
         </ol>
         <div class="callout"><p data-l="ja">購入や返金に関するお問い合わせは、Microsoft Store のサポート窓口へお願いします。</p><p data-l="en">For questions about purchases or refunds, please contact Microsoft Store support.</p></div>
       </section>
@@ -289,7 +289,7 @@
         <div class="lockbox">
           <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#lock"/></svg>
           <h4><span data-l="ja">元のファイル（mp3・ファイル名・フォルダ）は変更されません</span><span data-l="en">Your files (mp3s, file names, and folders) are never changed</span></h4>
-          <p><span data-l="ja">ここで説明する編集は、すべてアプリの中だけに保存されます。いつでも元の情報に戻すことができます。</span><span data-l="en">Everything described here is saved only inside the app. You can always go back to the original info.</span></p>
+          <p><span data-l="ja">ここで説明する編集は、すべてアプリの中だけに保存されます。編集を誤った場合でも、元の情報に戻すことができます。</span><span data-l="en">Everything described here is saved only inside the app. Even if you make a mistake, you can go back to the original info.</span></p>
         </div>
 
         <h3><span data-l="ja">曲名・アーティスト・アルバムを変更する</span><span data-l="en">Change the title, artist, or album</span></h3>
@@ -349,8 +349,8 @@
           <li>Under “Photo”, pick an image (JPEG, PNG, BMP, GIF, or WebP) with “Choose Image…”. Under “Solid Color”, pick a swatch, enter a color code, or use “Random Color”.</li>
           <li>Press “Apply”.</li>
         </ol>
-        <p data-l="ja">選んだ写真はアプリ内にコピーして保存されます。元の画像や mp3 ファイルは変更されません。「元の写真に戻す」で、フォルダや mp3 の写真に戻すことができます。</p>
-        <p data-l="en">The photo you choose is copied into the app. The original image and mp3 files are not changed. “Use Original Photo” goes back to the picture from the folder or mp3.</p>
+        <p data-l="ja">選んだ写真はアプリ内にコピーして保存されます。元の画像や mp3 ファイルは変更されません。設定した写真を取り消したい場合は、「元の写真に戻す」を押してください。</p>
+        <p data-l="en">The photo you choose is copied into the app. The original image and mp3 files are not changed. To undo the photo you set, press “Use Original Photo”.</p>
         <figure class="fig">
           <img src="assets/img/shots/album-art.png" width="1600" height="1000" loading="lazy" alt="アルバム写真・色の変更" data-alt-ja="アルバム写真・色の変更" data-alt-en="Change Album Photo or Color">
           <figcaption><span data-l="ja">アルバム写真・色の変更</span><span data-l="en">Change Album Photo or Color</span></figcaption>
@@ -451,6 +451,8 @@
       <!-- 10 ミニプレイヤー -->
       <section id="mini">
         <h2><span class="n">10</span><span data-l="ja">ミニプレイヤー</span><span data-l="en">Mini Player</span></h2>
+        <p data-l="ja">作業中など、画面を広く使いたい場合は、ミニプレイヤーに切り替えてください。</p>
+        <p data-l="en">When you want more room on your screen, for example while working, switch to the mini player.</p>
         <ol data-l="ja">
           <li>再生バー右端のボタンを押すか、「表示」メニューの「ミニプレイヤー」を選びます（<span class="keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd></span>）。</li>
           <li>通常の画面に戻すときは、ミニプレイヤー右上の「通常の画面に戻る」を押します（<span class="keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd></span> か <kbd>Esc</kbd> でも戻ることができます）。</li>
@@ -492,8 +494,8 @@
       <!-- 12 バックアップと復元 -->
       <section id="backup">
         <h2><span class="n">12</span><span data-l="ja">バックアップと復元</span><span data-l="en">Backup and Restore</span></h2>
-        <p data-l="ja">お気に入り・プレイリスト・編集・写真・設定などのアプリ内のデータを、1つのファイルに書き出して保存できます。</p>
-        <p data-l="en">You can export your favorites, playlists, edits, photos, and settings to a single file.</p>
+        <p data-l="ja">お気に入り・プレイリスト・編集・写真・設定などのアプリ内のデータを、1つのファイルに書き出して保存できます。パソコンを買い替える前や、アプリを入れ直す前に、バックアップを書き出してください。</p>
+        <p data-l="en">You can export your favorites, playlists, edits, photos, and settings to a single file. Export a backup before you replace your PC or reinstall the app.</p>
 
         <h3><span data-l="ja">バックアップを書き出す</span><span data-l="en">Export a backup</span></h3>
         <ol data-l="ja">
