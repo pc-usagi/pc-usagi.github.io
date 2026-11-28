@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ぴーしーうさぎ</title>
+<meta name="description" content="ぴーしーうさぎのサイトです。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/local-uta-player/assets/img/logo.svg" type="image/svg+xml">
+<script src="/assets/analytics.js" defer></script>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --text:#1b1b1f; --muted:#5c5f66; --link:#1458c8; --line:#e4e4e7; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1c1e; --text:#f2f2f4; --muted:#a4a6ad; --link:#7cb0ff; --line:#3a3a3e; } }
+  html, body { margin:0; background:var(--bg); color:var(--text); }
+  body { font-family:"Segoe UI Variable Text","Segoe UI","Yu Gothic UI","Meiryo UI","Hiragino Sans",system-ui,sans-serif;
+         line-height:1.8; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:48px 24px; box-sizing:border-box; text-align:center; }
+  .usagi { width:120px; height:81px; background:currentColor; -webkit-mask:url(/local-uta-player/assets/img/pc-usagi.svg) center/contain no-repeat; mask:url(/local-uta-player/assets/img/pc-usagi.svg) center/contain no-repeat; }
+  h1 { font-size:1.6rem; margin:20px 0 4px; letter-spacing:.04em; }
+  p { margin:0; color:var(--muted); }
+  ul { list-style:none; padding:0; margin:32px 0 0; border-top:1px solid var(--line); min-width:min(320px, 100%); }
+  li { border-bottom:1px solid var(--line); }
+  a { display:flex; align-items:center; gap:12px; justify-content:center; padding:16px 8px; color:var(--link); font-weight:600; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  a img { width:24px; height:24px; }
+</style>
+</head>
+<body>
+  <div class="usagi" role="img" aria-label="ぴーしーうさぎ"></div>
+  <h1>ぴーしーうさぎ</h1>
+  <p>PC Usagi</p>
+  <ul>
+    <li><a href="/local-uta-player/"><img src="/local-uta-player/assets/img/logo.svg" alt="">Local Uta Player</a></li>
+  </ul>
+</body>
+</html>

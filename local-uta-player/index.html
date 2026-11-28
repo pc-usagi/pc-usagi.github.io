@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ja"
+  data-title-ja="Local Uta Player — PC の mp3 を聴く、シンプルなミュージックプレイヤー"
+  data-title-en="Local Uta Player — A simple music player for the mp3 files on your PC"
+  data-desc-ja="PC に保存した mp3 を聴くための、すっきりとしたシンプルなミュージックプレイヤー。買い切り・広告なし・オフラインで動作します。Windows 11 用。"
+  data-desc-en="A clean, simple music player for the mp3 files saved on your PC. One-time purchase, no ads, works offline. For Windows 11.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Uta Player — PC の mp3 を聴く、シンプルなミュージックプレイヤー</title>
+<meta name="description" content="PC に保存した mp3 を聴くための、すっきりとしたシンプルなミュージックプレイヤー。買い切り・広告なし・オフラインで動作します。Windows 11 用。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/clap.js" defer></script>
+<script src="/assets/analytics.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="">Local Uta Player</a>
+    <div class="header-end">
+      <div class="lang-toggle" role="group" aria-label="言語 / Language">
+        <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ヒーロー -->
+  <section class="hero">
+    <img class="hero-logo" src="assets/img/logo.svg" alt="">
+    <h1>Local Uta Player</h1>
+    <p class="tagline">
+      <span data-l="ja">PC に保存した mp3 を聴くための、<br>すっきりとしたシンプルなミュージックプレイヤーです。</span>
+      <span data-l="en">A clean, simple music player<br>for the mp3 files saved on your PC.</span>
+    </p>
+    <a class="btn btn-primary store-btn" href="#install" data-store-link data-store-note="store-note-hero">
+      <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#bag"/></svg>
+      <span data-l="ja">Microsoft Store で入手</span><span data-l="en">Get it from Microsoft Store</span>
+      <span class="price"><span data-l="ja">500円</span><span data-l="en">¥500</span></span>
+    </a>
+    <p class="store-note" id="store-note-hero" role="status">
+      <span data-l="ja">Microsoft Store での公開を準備しています。もうしばらくお待ちください。</span>
+      <span data-l="en">We are preparing the Microsoft Store release. Please check back soon.</span>
+    </p>
+    <p class="sub">
+      <span data-l="ja">買い切り・広告なし・アップデートも無料</span>
+      <span data-l="en">One-time purchase · No ads · Free updates</span>
+    </p>
+    <p class="ver">v1.0.0 &nbsp;•&nbsp; Windows 11</p>
+    <p class="links">
+      <a href="docs.html"><span data-l="ja">使い方</span><span data-l="en">How to Use</span></a>
+      <a href="terms.html"><span data-l="ja">利用規約</span><span data-l="en">Terms of Use</span></a>
+      <a href="#changelog"><span data-l="ja">更新履歴</span><span data-l="en">Release Notes</span></a>
+    </p>
+    <div class="hero-shot">
+      <picture>
+        <source srcset="assets/img/shots/hero-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="assets/img/shots/hero-light.png" width="2400" height="1500"
+             alt="Local Uta Player の画面" data-alt-ja="Local Uta Player の画面" data-alt-en="Local Uta Player screenshot">
+      </picture>
+    </div>
+  </section>
+
+  <!-- 作者のことば -->
+  <section class="read message" aria-label="作者のことば">
+    <p data-l="ja">PC に保存した mp3 を美しい画面で聴きたくて、このプレイヤーを自分のために作りました。同じように感じている方に使っていただけたら、うれしいです。</p>
+    <p data-l="en">I wanted to listen to the mp3 files on my PC in a beautiful window, so I made this player for myself. I would be happy if it is useful to anyone who feels the same way.</p>
+    <p class="sign"><span data-l="ja">ぴーしーうさぎ</span><span data-l="en">PC Usagi</span><span class="usagi" aria-hidden="true"></span></p>
+  </section>
+
+  <!-- 特徴 -->
+  <section class="section wrap" id="features">
+    <h2 class="section-title"><span data-l="ja">特徴</span><span data-l="en">Highlights</span></h2>
+    <div class="cards">
+      <div class="card">
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#tag"/></svg>
+        <h3><span data-l="ja">買い切り・広告なし</span><span data-l="en">One-time purchase, no ads</span></h3>
+        <p data-l="ja">500円の買い切りです。広告の表示や追加の料金はなく、アップデートも無料です。</p>
+        <p data-l="en">A one-time purchase of ¥500. No ads and no extra charges. Updates are free.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#disc"/></svg>
+        <h3><span data-l="ja">アルバムを管理</span><span data-l="en">Organize your albums</span></h3>
+        <p data-l="ja">曲名やアルバムの修正、ジャケットやアーティスト写真の設定ができます。変更はアプリの中だけに記録するので、元のファイル（mp3・ファイル名・フォルダ）はそのままです。</p>
+        <p data-l="en">Fix song and album names, and set album art and artist photos. Changes are saved only inside the app, so your original files (mp3s, file names, and folders) stay as they are.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#wifi-off"/></svg>
+        <h3><span data-l="ja">オフラインで動作</span><span data-l="en">Works offline</span></h3>
+        <p data-l="ja">インターネットに接続しなくても使えます。音楽は、お使いの PC の中だけで再生します。</p>
+        <p data-l="en">No internet connection needed. Your music plays only on your own PC.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#music"/></svg>
+        <h3><span data-l="ja">サンプル曲ですぐ試せる</span><span data-l="en">Try it right away with samples</span></h3>
+        <p data-l="ja">サンプル曲が入っているので、フォルダを用意しなくても、すぐに使い心地を試せます。</p>
+        <p data-l="en">Sample songs are included, so you can try the app without preparing a folder.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主な機能 -->
+  <section class="section" id="functions">
+    <h2 class="section-title"><span data-l="ja">主な機能</span><span data-l="en">Main Features</span></h2>
+    <ul class="features">
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#disc"/></svg>
+        <h3><span data-l="ja">アルバム表示</span><span data-l="en">Album view</span></h3>
+        <p><span data-l="ja">アルバムを開くと、ジャケットの色で背景と文字の色が変わります。</span><span data-l="en">When you open an album, the background and text take on the colors of its cover.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#shuffle"/></svg>
+        <h3><span data-l="ja">シャッフル・リピート</span><span data-l="en">Shuffle and repeat</span></h3>
+        <p><span data-l="ja">シャッフルと、全曲／1曲のリピートに対応しています。</span><span data-l="en">Shuffle, plus repeat for all songs or one song.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#pencil"/></svg>
+        <h3><span data-l="ja">曲情報の編集</span><span data-l="en">Edit song info</span></h3>
+        <p><span data-l="ja">曲名・アーティスト・アルバムを直せます。元のファイルはそのままです。</span><span data-l="en">Fix titles, artists, and albums. Your original files are not changed.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#star"/></svg>
+        <h3><span data-l="ja">お気に入り</span><span data-l="en">Favorites</span></h3>
+        <p><span data-l="ja">気に入った曲に印をつけて、まとめて聴けます。</span><span data-l="en">Star the songs you like and listen to them together.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#playlist"/></svg>
+        <h3><span data-l="ja">プレイリスト</span><span data-l="en">Playlists</span></h3>
+        <p><span data-l="ja">好きな曲を、好きな順番に並べられます。</span><span data-l="en">Put your favorite songs in any order you like.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#mini"/></svg>
+        <h3><span data-l="ja">ミニプレイヤー</span><span data-l="en">Mini player</span></h3>
+        <p><span data-l="ja">小さなウィンドウで、作業のじゃまをしません。</span><span data-l="en">A small window that stays out of your way.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#moon"/></svg>
+        <h3><span data-l="ja">ライト／ダーク</span><span data-l="en">Light and dark</span></h3>
+        <p><span data-l="ja">時刻での自動切り替えと、どちらかに固定する設定があります。</span><span data-l="en">Switch automatically by time of day, or keep one look.</span></p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#archive"/></svg>
+        <h3><span data-l="ja">バックアップと復元</span><span data-l="en">Backup and restore</span></h3>
+        <p><span data-l="ja">お気に入り・プレイリスト・編集・写真・設定を、1つのファイルに書き出して残せます。</span><span data-l="en">Export your favorites, playlists, edits, photos, and settings to a single file.</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- スクリーンショット -->
+  <section class="section wrap" id="screenshots">
+    <h2 class="section-title"><span data-l="ja">スクリーンショット</span><span data-l="en">Screenshots</span></h2>
+    <ul class="gallery" data-gallery>
+      <li><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/album-light.png" width="1600" height="1000" loading="lazy" alt="アルバム表示（ライト）" data-alt-ja="アルバム表示（ライト）" data-alt-en="Album view (light)"></button><figcaption class="cap"><span data-l="ja">アルバム表示（ライト）</span><span data-l="en">Album view (light)</span></figcaption></figure></li>
+      <li><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/album-dark.png" width="1600" height="1000" loading="lazy" alt="アルバム表示（ダーク）" data-alt-ja="アルバム表示（ダーク）" data-alt-en="Album view (dark)"></button><figcaption class="cap"><span data-l="ja">アルバム表示（ダーク）</span><span data-l="en">Album view (dark)</span></figcaption></figure></li>
+      <li><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/artists.png" width="1600" height="1000" loading="lazy" alt="アーティスト表示" data-alt-ja="アーティスト表示" data-alt-en="Artist view"></button><figcaption class="cap"><span data-l="ja">アーティスト表示</span><span data-l="en">Artist view</span></figcaption></figure></li>
+      <li><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/mini-player.png" width="1600" height="1000" loading="lazy" alt="ミニプレイヤー" data-alt-ja="ミニプレイヤー" data-alt-en="Mini player"></button><figcaption class="cap"><span data-l="ja">ミニプレイヤー</span><span data-l="en">Mini player</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/playlist-edit.png" width="1600" height="1000" loading="lazy" alt="プレイリストの編集" data-alt-ja="プレイリストの編集" data-alt-en="Editing a playlist"></button><figcaption class="cap"><span data-l="ja">プレイリストの編集</span><span data-l="en">Editing a playlist</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/songs-menu.png" width="1600" height="1000" loading="lazy" alt="曲の一覧と右クリックメニュー" data-alt-ja="曲の一覧と右クリックメニュー" data-alt-en="Song list and right-click menu"></button><figcaption class="cap"><span data-l="ja">曲の一覧と右クリックメニュー</span><span data-l="en">Song list and right-click menu</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/artist-photo.png" width="1600" height="1000" loading="lazy" alt="アーティスト写真の変更" data-alt-ja="アーティスト写真の変更" data-alt-en="Changing an artist photo"></button><figcaption class="cap"><span data-l="ja">アーティスト写真の変更</span><span data-l="en">Changing an artist photo</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/album-color.png" width="1600" height="1000" loading="lazy" alt="写真のないアルバム（単色）" data-alt-ja="写真のないアルバム（単色）" data-alt-en="Album without a photo (solid color)"></button><figcaption class="cap"><span data-l="ja">写真のないアルバム（単色）</span><span data-l="en">Album without a photo (solid color)</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/edit-song.png" width="1600" height="1000" loading="lazy" alt="曲情報の編集" data-alt-ja="曲情報の編集" data-alt-en="Editing song info"></button><figcaption class="cap"><span data-l="ja">曲情報の編集</span><span data-l="en">Editing song info</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/album-art.png" width="1600" height="1000" loading="lazy" alt="アルバム写真・色の変更" data-alt-ja="アルバム写真・色の変更" data-alt-en="Changing album photo or color"></button><figcaption class="cap"><span data-l="ja">アルバム写真・色の変更</span><span data-l="en">Changing album photo or color</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/settings.png" width="1600" height="1000" loading="lazy" alt="環境設定" data-alt-ja="環境設定" data-alt-en="Settings"></button><figcaption class="cap"><span data-l="ja">環境設定</span><span data-l="en">Settings</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/favorites-dark.png" width="1600" height="1000" loading="lazy" alt="お気に入り（ダーク）" data-alt-ja="お気に入り（ダーク）" data-alt-en="Favorites (dark)"></button><figcaption class="cap"><span data-l="ja">お気に入り（ダーク）</span><span data-l="en">Favorites (dark)</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/playlist-dark.png" width="1600" height="1000" loading="lazy" alt="プレイリスト（ダーク）" data-alt-ja="プレイリスト（ダーク）" data-alt-en="Playlist (dark)"></button><figcaption class="cap"><span data-l="ja">プレイリスト（ダーク）</span><span data-l="en">Playlist (dark)</span></figcaption></figure></li>
+      <li data-extra hidden><figure><button class="shot-btn" type="button" data-zoom><img src="assets/img/shots/first-run.png" width="1600" height="1000" loading="lazy" alt="初回起動時" data-alt-ja="初回起動時" data-alt-en="First launch"></button><figcaption class="cap"><span data-l="ja">初回起動時</span><span data-l="en">First launch</span></figcaption></figure></li>
+    </ul>
+    <div class="gallery-more">
+      <button class="btn btn-outline" type="button" data-gallery-toggle aria-expanded="false">
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#grid"/></svg>
+        <span class="when-closed"><span data-l="ja">くわしく見る（全14枚）</span><span data-l="en">See all (14)</span></span>
+        <span class="when-open"><span data-l="ja">一覧を閉じる</span><span data-l="en">Show fewer</span></span>
+      </button>
+      <p class="hint"><span data-l="ja">画像を押すと、大きく表示します。</span><span data-l="en">Select an image to enlarge it.</span></p>
+    </div>
+  </section>
+
+  <!-- インストール -->
+  <section class="section wrap" id="install">
+    <h2 class="section-title"><span data-l="ja">インストール</span><span data-l="en">Install</span></h2>
+    <ol class="steps">
+      <li>
+        <div class="head"><span class="num">1</span><h3><span data-l="ja">Microsoft Store で購入</span><span data-l="en">Buy on Microsoft Store</span></h3></div>
+        <p data-l="ja">このページの「Microsoft Store で入手」から、ストアのページを開いて購入します。</p>
+        <p data-l="en">Use “Get it from Microsoft Store” on this page to open the Store page and buy the app.</p>
+      </li>
+      <li>
+        <div class="head"><span class="num">2</span><h3><span data-l="ja">インストール</span><span data-l="en">Install</span></h3></div>
+        <p data-l="ja">ストアの画面で「インストール」を押します。</p>
+        <p data-l="en">Press “Install” in the Store.</p>
+      </li>
+      <li>
+        <div class="head"><span class="num">3</span><h3><span data-l="ja">起動</span><span data-l="en">Open</span></h3></div>
+        <p data-l="ja">スタートメニューから Local Uta Player を開きます。</p>
+        <p data-l="en">Open Local Uta Player from the Start menu.</p>
+      </li>
+      <li>
+        <div class="head"><span class="num">4</span><h3><span data-l="ja">サンプルかフォルダを選ぶ</span><span data-l="en">Pick samples or a folder</span></h3></div>
+        <p data-l="ja">最初の画面で「サンプルで試す」か「フォルダを選択…」を選びます。</p>
+        <p data-l="en">On the first screen, choose “Try with Samples” or “Choose Folder…”.</p>
+      </li>
+    </ol>
+    <p class="after-steps">
+      <span data-l="ja">アップデートは Microsoft Store から自動で届きます。<br>アンインストールは Windows の「設定 › アプリ」から行えます。削除しても音楽ファイルは消えません。<br>アプリ内のデータ（編集・お気に入り・プレイリスト・写真・設定）は消えるので、残したいときは先に<a href="docs.html#backup">バックアップ</a>を書き出してください。</span>
+      <span data-l="en">Updates arrive automatically from Microsoft Store.<br>You can uninstall from Windows “Settings › Apps”. Your music files are not deleted.<br>The app’s own data (edits, favorites, playlists, photos, and settings) is removed, so <a href="docs.html#backup">export a backup</a> first if you want to keep it.</span>
+    </p>
+  </section>
+
+  <!-- 対応しているフォルダ構成 -->
+  <section class="section read" id="folders">
+    <h2 class="section-title"><span data-l="ja">対応しているフォルダ構成</span><span data-l="en">Supported Folder Structure</span></h2>
+    <p class="section-lead">
+      <span data-l="ja">フォルダ名からアーティスト名とアルバム名を、ファイル名から番号と曲名を読み込みます。</span>
+      <span data-l="en">Artist and album names are read from folder names, and track numbers and titles from file names.</span>
+    </p>
+<pre class="tree" data-l="ja">Music
+└ アーティスト名
+    └ アルバム名
+        ├ 01 曲名.mp3
+        └ 02 曲名.mp3</pre>
+<pre class="tree" data-l="en">Music
+└ Artist
+    └ Album
+        ├ 01 Title.mp3
+        └ 02 Title.mp3</pre>
+    <p class="tree-example">
+      <span data-l="ja">例：<code>Music\アーティスト名\アルバム名\01 曲名.mp3</code></span>
+      <span data-l="en">Example: <code>Music\Artist\Album\01 Title.mp3</code></span>
+    </p>
+  </section>
+
+  <!-- ご利用にあたって -->
+  <section class="section read" id="notes">
+    <h2 class="section-title"><span data-l="ja">ご利用にあたって</span><span data-l="en">Before You Use It</span></h2>
+    <ul class="notes">
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#alert"/></svg>
+        <h3><span data-l="ja">ご自身の判断でお使いください</span><span data-l="en">Use at your own discretion</span></h3>
+        <p data-l="ja">本ソフトは、ご自身の自己責任において使用するものとし、本ソフトのご利用によって生じたいかなる損害について当方は一切の責任を負いません。また、本ソフトのご利用には<a href="terms.html">利用規約</a>への同意が必須です。</p>
+        <p data-l="en">You use this software at your own risk. The author is not responsible for any damage caused by using it. You must agree to the <a href="terms.html">Terms of Use</a> to use this software.</p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#no-chat"/></svg>
+        <h3><span data-l="ja">個別のサポートはできません</span><span data-l="en">No individual support</span></h3>
+        <p data-l="ja">使い方のご質問や、個別のお問い合わせにはお答えできませんので、あしからずご了承ください。</p>
+        <p data-l="en">I can’t answer questions about how to use the app or other individual inquiries. Thank you for understanding.</p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#bug"/></svg>
+        <h3><span data-l="ja">当方へのご連絡に関して</span><span data-l="en">Contacting the author</span></h3>
+        <p data-l="ja">ご感想・不具合等のご報告は、<a href="#clap">拍手のコメント</a>までお送りいただけますと幸いです。返信はしていません。</p>
+        <p data-l="en">Please send feedback and bug reports as an <a href="#clap">applause comment</a>. I don’t reply to comments.</p>
+      </li>
+      <li>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#bag"/></svg>
+        <h3><span data-l="ja">購入・返金について</span><span data-l="en">Purchases and refunds</span></h3>
+        <p data-l="ja">購入や返金に関するお問い合わせは、<a href="https://support.microsoft.com/ja-jp/account-billing" rel="noopener">Microsoft Store のサポート窓口</a>へお願いします。</p>
+        <p data-l="en">For questions about purchases or refunds, please contact <a href="https://support.microsoft.com/en-us/account-billing" rel="noopener">Microsoft Store support</a>.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 拍手 -->
+  <section class="section" id="clap">
+    <h2 class="section-title"><span data-l="ja">拍手</span><span data-l="en">Applause</span></h2>
+    <p class="section-lead">
+      <span data-l="ja">ご感想や不具合のご報告は、拍手の一言コメントで受け付けています。<br>拍手だけでも送れます。</span>
+      <span data-l="en">Feedback and bug reports are welcome as a short comment with your applause.<br>You can also send applause only.</span>
+    </p>
+    <div class="clap-box" data-clap>
+      <div class="clap-entry">
+        <div class="clap-top">
+          <button class="btn btn-outline-accent clap-btn" type="button" data-clap-send>
+            <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#clap"/></svg>
+            <span data-l="ja">拍手を送る</span><span data-l="en">Send Applause</span>
+          </button>
+          <p class="clap-count"><span data-l="ja">これまでの拍手</span><span data-l="en">Applause so far:</span> <span class="n">—</span></p>
+        </div>
+        <div class="clap-form">
+          <label for="clap-comment"><span data-l="ja">一言コメント（任意）</span><span data-l="en">Short comment (optional)</span></label>
+          <textarea id="clap-comment" rows="4" maxlength="400"
+            placeholder="感想や、不具合の内容など" data-placeholder-ja="感想や、不具合の内容など" data-placeholder-en="Your thoughts, or details of a problem"></textarea>
+          <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="clap-row">
+            <span class="clap-len" aria-live="polite">0 / 140</span>
+            <button class="btn btn-primary" type="button" data-clap-comment><span data-l="ja">コメントを送信</span><span data-l="en">Send Comment</span></button>
+          </div>
+          <p class="clap-status" role="status" hidden></p>
+          <p class="clap-fine">
+            <span data-l="ja">コメントは開発者だけが読みます。返信はしていません。<br>また、ご対応のお約束はできません。<br>個人情報は書かないでください。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</span>
+            <span data-l="en">Only the developer reads comments. I don’t reply.<br>I also can’t promise to act on every comment.<br>Please don’t include personal information. See the <a href="privacy.html">Privacy Policy</a> for details.</span>
+          </p>
+        </div>
+      </div>
+      <div class="clap-done" hidden>
+        <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#check-circle"/></svg>
+        <h3 tabindex="-1"><span data-l="ja">拍手ありがとうございました</span><span data-l="en">Thank you for the applause!</span></h3>
+        <p data-got-comment><span data-l="ja">コメントも受け取りました。</span><span data-l="en">Your comment was received, too.</span></p>
+        <blockquote></blockquote>
+        <p class="clap-count"><span data-l="ja">これまでの拍手</span><span data-l="en">Applause so far:</span> <span class="n">—</span></p>
+        <p><button class="linklike" type="button" data-clap-again><span data-l="ja">もう一度拍手する</span><span data-l="en">Applaud again</span></button></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新履歴 -->
+  <section class="section read" id="changelog">
+    <h2 class="section-title"><span data-l="ja">更新履歴</span><span data-l="en">Release Notes</span></h2>
+    <ul class="changes">
+      <li>
+        <span class="v">v1.0.0</span>
+        <span><span data-l="ja">最初の公開です。</span><span data-l="en">First release.</span></span>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap bar">
+    <span>© 2026 <span data-l="ja">ぴーしーうさぎ</span><span data-l="en">PC Usagi</span></span>
+    <nav aria-label="フッター">
+      <a href="docs.html"><span data-l="ja">使い方</span><span data-l="en">How to Use</span></a>
+      <a href="terms.html"><span data-l="ja">利用規約</span><span data-l="en">Terms of Use</span></a>
+      <a href="privacy.html"><span data-l="ja">プライバシーポリシー</span><span data-l="en">Privacy Policy</span></a>
+      <a href="#changelog"><span data-l="ja">更新履歴</span><span data-l="en">Release Notes</span></a>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="スクリーンショット" data-aria-label-ja="スクリーンショット" data-aria-label-en="Screenshot">
+  <div class="lb-inner">
+    <img alt="">
+    <p class="lb-cap"></p>
+  </div>
+  <button class="lb-btn lb-close" type="button" aria-label="閉じる" data-aria-label-ja="閉じる" data-aria-label-en="Close"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#x"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" aria-label="前の画像" data-aria-label-ja="前の画像" data-aria-label-en="Previous image"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#chev-left"/></svg></button>
+  <button class="lb-btn lb-next" type="button" aria-label="次の画像" data-aria-label-ja="次の画像" data-aria-label-en="Next image"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#chev-right"/></svg></button>
+</dialog>
+</body>
+</html>
