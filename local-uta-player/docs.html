@@ -198,12 +198,12 @@
         </ul>
         <h3><span data-l="ja">アルバム写真</span><span data-l="en">Album art</span></h3>
         <ul data-l="ja">
-          <li>アルバムのフォルダに画像（<code>cover.jpg</code>・<code>folder.jpg</code> など。.png も使えます）がある場合は、その画像を使います。</li>
+          <li>アルバムのフォルダに画像がある場合は、その画像を使います。読み込む名前は <code>cover</code>・<code>folder</code>・<code>front</code>・<code>album</code>・<code>albumart</code>・<code>jacket</code> で、形式は .jpg・.jpeg・.png です（例：<code>cover.jpg</code>）。</li>
           <li>ない場合は、mp3 に入っている画像を使います。</li>
           <li>どちらもない場合は、ランダムな色の単色で表示します。あとから写真や色を変更できます（<a href="#edit">8. 曲情報・写真を編集する</a>）。</li>
         </ul>
         <ul data-l="en">
-          <li>If the album folder has a picture (<code>cover.jpg</code>, <code>folder.jpg</code>, and so on; .png also works), that picture is used.</li>
+          <li>If the album folder has a picture, that picture is used. The file name can be <code>cover</code>, <code>folder</code>, <code>front</code>, <code>album</code>, <code>albumart</code>, or <code>jacket</code>, in .jpg, .jpeg, or .png format (for example, <code>cover.jpg</code>).</li>
           <li>Otherwise, the picture inside the mp3 is used.</li>
           <li>If there is neither, the album is shown in a random solid color. You can change the photo or color later (<a href="#edit">8. Edit Info and Photos</a>).</li>
         </ul>
@@ -342,12 +342,12 @@
         <h3><span data-l="ja">アルバム写真・色を変更する</span><span data-l="en">Change album art or color</span></h3>
         <ol data-l="ja">
           <li>アルバムの詳細パネルにある写真のボタンを押します。アルバムや曲を右クリックして「アルバム写真・色を変更…」を選んでも開けます。</li>
-          <li>「写真」では、画像（JPEG・PNG など）をドラッグするか、「画像を選択…」で選びます。「単色カラー」では、色見本・カラーコード・「ランダムな色」から選びます。</li>
+          <li>「写真」では、「画像を選択…」で画像（JPEG・PNG・BMP・GIF・WebP）を選びます。「単色カラー」では、色見本・カラーコード・「ランダムな色」から選びます。</li>
           <li>「適用」を押します。</li>
         </ol>
         <ol data-l="en">
           <li>Press the photo button in the album detail panel. You can also right-click an album or song and choose “Change Album Photo or Color…”.</li>
-          <li>Under “Photo”, drag in an image (JPEG, PNG, and so on) or pick one with “Choose Image…”. Under “Solid Color”, pick a swatch, enter a color code, or use “Random Color”.</li>
+          <li>Under “Photo”, pick an image (JPEG, PNG, BMP, GIF, or WebP) with “Choose Image…”. Under “Solid Color”, pick a swatch, enter a color code, or use “Random Color”.</li>
           <li>Press “Apply”.</li>
         </ol>
         <p data-l="ja">選んだ写真はアプリ内にコピーして保存します。元の画像や mp3 ファイルは変更しません。「元の写真に戻す」で、フォルダや mp3 の写真に戻せます。</p>
@@ -383,14 +383,14 @@
         <ul data-l="ja">
           <li>画像の中央を丸く切り抜いて表示します。</li>
           <li>パソコンから選んだ画像は、約512ピクセルに縮小してアプリ内に写します。元の画像は変更しません。元の画像を消したり移動したりしても、表示は消えません。</li>
-          <li>写真を設定していないアーティストは、写真のあるいちばん新しいアルバムの写真を表示します。写真のあるアルバムがないときは、人の形のアイコンで表示します。</li>
+          <li>写真を設定していないアーティストは、写真のあるアルバムのうち、いちばん最近読み込んだアルバムの写真を表示します。写真のあるアルバムがないときは、人の形のアイコンで表示します。</li>
           <li>「白樺ノート &amp; 灯台ラジオ」のように複数の名前が入ったアーティストは、ひとつのアーティストとして扱います。写真は、アーティストごとに設定してください。</li>
           <li>変更は <span class="keys"><kbd>Ctrl</kbd> + <kbd>Z</kbd></span> で元に戻せます。</li>
         </ul>
         <ul data-l="en">
           <li>The center of the image is cropped into a circle.</li>
           <li>An image you choose from your PC is shrunk to about 512 pixels and copied into the app. The original image is not changed, and the photo stays even if you delete or move the original.</li>
-          <li>Artists without a photo show the cover of their newest album that has one. If none of their albums has a photo, a person icon is shown.</li>
+          <li>Artists without a photo show the cover of the album with art that was most recently loaded into the library. If none of their albums has a photo, a person icon is shown.</li>
           <li>A name with several artists, such as “Artist A &amp; Artist B”, is treated as one artist. Set a photo for each artist separately.</li>
           <li>You can undo the change with <span class="keys"><kbd>Ctrl</kbd> + <kbd>Z</kbd></span>.</li>
         </ul>
@@ -423,23 +423,23 @@
         <h3><span data-l="ja">プレイリストを作る</span><span data-l="en">Create a playlist</span></h3>
         <ol data-l="ja">
           <li>サイドバーの「プレイリスト」の ＋ を押します（<span class="keys"><kbd>Ctrl</kbd> + <kbd>N</kbd></span>）。</li>
-          <li>名前を入力します。</li>
-          <li>「曲を追加…」で曲を選びます。曲を右クリックして「プレイリストに追加」を選んでも追加できます。</li>
+          <li>名前を入力して、「作成」を押します。</li>
+          <li>プレイリストを開いて「編集」を押し、「曲を追加…」で曲を選びます。曲を右クリックして「プレイリストに追加」を選んでも追加できます。</li>
         </ol>
         <ol data-l="en">
           <li>Press ＋ next to “Playlists” in the sidebar (<span class="keys"><kbd>Ctrl</kbd> + <kbd>N</kbd></span>).</li>
-          <li>Enter a name.</li>
-          <li>Pick songs with “Add Songs…”. You can also right-click a song and choose “Add to Playlist”.</li>
+          <li>Enter a name and press “Create”.</li>
+          <li>Open the playlist, press “Edit”, and pick songs with “Add Songs…”. You can also right-click a song and choose “Add to Playlist”.</li>
         </ol>
         <h3><span data-l="ja">プレイリストを編集・削除する</span><span data-l="en">Edit or delete a playlist</span></h3>
         <ol data-l="ja">
           <li>プレイリストを開き、「編集」を押します。</li>
-          <li>名前の変更、ドラッグや ▲▼ での並べ替え、× での曲の削除ができます。プレイリストそのものを消すときは「プレイリストを削除」を押します。</li>
+          <li>名前の変更、ドラッグや「上へ」「下へ」のボタン（∧ ∨）での並べ替え、× での曲の削除ができます。プレイリストそのものを消すときは「プレイリストを削除」を押します。</li>
           <li>「完了」を押します。</li>
         </ol>
         <ol data-l="en">
           <li>Open the playlist and press “Edit”.</li>
-          <li>Rename it, reorder songs by dragging or with ▲▼, and remove songs with ×. To delete the playlist itself, press “Delete Playlist”.</li>
+          <li>Rename it, reorder songs by dragging or with the Move Up / Move Down buttons (∧ ∨), and remove songs with ×. To delete the playlist itself, press “Delete Playlist”.</li>
           <li>Press “Done”.</li>
         </ol>
         <figure class="fig">
@@ -480,6 +480,7 @@
           <tr><th><span data-l="ja">外観</span><span data-l="en">Appearance</span></th><td><span data-l="ja">時刻で自動的に切り替える（ダークにする時間帯を指定）／ライト／ダーク</span><span data-l="en">Switch automatically by time (set the dark hours) / Light / Dark</span></td></tr>
           <tr><th><span data-l="ja">アクセントカラー</span><span data-l="en">Accent color</span></th><td><span data-l="ja">ボタンや選択中の行の色を、8色から選びます。</span><span data-l="en">Choose from 8 colors for buttons and selected rows.</span></td></tr>
           <tr><th><span data-l="ja">再生バーの位置</span><span data-l="en">Playback bar</span></th><td><span data-l="ja">下（標準）／上</span><span data-l="en">Bottom (default) / Top</span></td></tr>
+          <tr><th><span data-l="ja">読み込み中のフォルダ</span><span data-l="en">Music Folders (sidebar)</span></th><td><span data-l="ja">サイドバーの「読み込み中のフォルダ」を、表示する／表示しない</span><span data-l="en">Show or hide “Music Folders” in the sidebar</span></td></tr>
           <tr><th><span data-l="ja">言語</span><span data-l="en">Language</span></th><td><span data-l="ja">表示する言語を選びます（日本語／English／Windows の表示言語に合わせる）。</span><span data-l="en">Choose the display language (Japanese / English / Match Windows display language).</span></td></tr>
           <tr><th><span data-l="ja">読み込むフォルダ</span><span data-l="en">Music folders</span></th><td><span data-l="ja">フォルダの追加と、ライブラリから外す操作ができます。外しても、フォルダと音楽ファイルは消えません。</span><span data-l="en">Add folders or remove them from the library. Removing a folder does not delete the folder or your music files.</span></td></tr>
         </table>
