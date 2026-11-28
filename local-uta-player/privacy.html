@@ -57,7 +57,8 @@
         <li>任意の一言コメント</li>
         <li>送信日時</li>
       </ul>
-      <p>作者は、IPアドレスを保存しません。いたずらを防ぐため、送信の回数を制限しています。この制限には、IPアドレスから作った元に戻せない値（ハッシュ）を使い、この値は1日で削除します。</p>
+      <p>通信の仕組み上、IPアドレスは Cloudflare のサーバーに届きますが、作者はIPアドレスを保存しません。拍手を受け付けるプログラムの記録（ログ）も使っていません。</p>
+      <p>いたずらを防ぐため、同じ送信元から1日に送れる回数を制限しています。この制限には、IPアドレスから作った元に戻せない値（ハッシュ）を使い、この値は日付が変わると削除します（日本時間）。</p>
       <p>拍手の回数を表示するため、配布サイトのページを開いたときにも、同じサービスへ通信します。このとき、作者は何も記録しません。</p>
       <p>コメントに個人情報を書かないでください。</p>
       <p>記録した内容は、作者だけが読み、感想・不具合の把握のためにだけ使います。第三者には提供しません（法令に基づく場合を除きます）。</p>
@@ -108,7 +109,8 @@
         <li>Your optional short comment</li>
         <li>The date and time it was sent</li>
       </ul>
-      <p>The author does not store IP addresses. To prevent abuse, the number of submissions is limited. This limit uses a value created from your IP address that cannot be turned back into it (a hash), and this value is deleted after one day.</p>
+      <p>Because of how the internet works, your IP address reaches Cloudflare’s servers, but the author does not store IP addresses. The program that receives applause does not keep logs either.</p>
+      <p>To prevent abuse, the number of submissions from the same sender per day is limited. This limit uses a value created from your IP address that cannot be turned back into it (a hash), and this value is deleted when the date changes (Japan time).</p>
       <p>To show the applause count, the website also connects to the same service when you open the page. The author records nothing at that time.</p>
       <p>Please do not include personal information in your comment.</p>
       <p>What is recorded is read only by the author and is used only to understand feedback and problems. It is not provided to third parties, except as required by law.</p>
