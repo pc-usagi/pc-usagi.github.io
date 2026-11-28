@@ -65,7 +65,7 @@
       if (busy) return;
       var comment = withComment ? textarea.value.trim() : "";
       if (withComment && !comment) {
-        say("コメントを入力してください。拍手だけを送るときは「拍手を送る」を押してください。",
+        say("コメントを入力してください。拍手のみを送る場合は「拍手を送る」を押してください。",
             "Please enter a comment. To send applause only, press “Send Applause”.");
         textarea.focus();
         return;
@@ -96,8 +96,8 @@
         if (j && typeof j.count === "number") setCount(j.count);
         showDone(comment);
       }).catch(function (e) {
-        if (e && e.rate) say("今日はこれ以上送れません。また明日お願いします。", "You can’t send more today. Please try again tomorrow.");
-        else say("送れませんでした。時間をおいて、もう一度お試しください。", "Could not send. Please try again later.");
+        if (e && e.rate) say("本日の送信回数の上限に達しました。明日以降に再度お試しください。", "You can’t send more today. Please try again tomorrow.");
+        else say("送信できませんでした。時間をおいて、再度お試しください。", "Could not send. Please try again later.");
       }).then(function () { busy = false; });
     }
 
